@@ -2,7 +2,7 @@
 
 ## 🔖 Sobre
 
-Este é um projeto desenvolvido como parte do curso de Lógica de Programação da Alura. O objetivo é criar um jogo simples em que o usuário tenta adivinhar um número aleatório gerado pelo sistema, utilizando lógica condicional e manipulação de eventos em JavaScript.
+Este é um projeto desenvolvido como parte do curso de Lógica de Programação da Alura. O objetivo é criar um jogo simples em que o usuário tenta adivinhar um número aleatório gerado pelo sistema, utilizando lógica condicional e manipulação de eventos.
 
 ## 🚀 Tecnologias
 
