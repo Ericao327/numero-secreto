@@ -21,8 +21,3 @@ Esse projeto foi desenvolvido utilizando as seguintes tecnologias:
 - A cada tentativa, o sistema informa se o número é maior ou menor que o valor inserido.
 - O jogo continua até o jogador acertar o número secreto.
 
-## 📂 Como rodar o projeto
-
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/Ericao327/numero-secreto.git
